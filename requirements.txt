@@ -1,0 +1,13 @@
+# Зависимости для АстроБота
+python-telegram-bot==22.6
+aiohttp==3.9.1
+beautifulsoup4==4.12.2
+requests==2.31.0
+python-dotenv==1.0.0
+translators==6.9.8
+lxml==4.9.3
+
+# Для разработки (опционально)
+# pytest==7.4.0
+# black==23.7.0
+# flake8==6.0.0
